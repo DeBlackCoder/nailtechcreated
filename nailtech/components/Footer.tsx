@@ -134,12 +134,17 @@ export default function Footer() {
           <p className="text-white/40 text-xs">
             © {year} Nail Studio by Sofia. All rights reserved.
           </p>
-          <p className="text-white/40 text-xs">
-            POWERED BY AVULEX TECHNOLOGIES <br />
-           Contact: 08132834789
-            07070766847 <br />
-            www.Avulextech.site
+          <p className="text-white/30 text-xs">
+            Powered by{" "}
+            <a href="https://avulextech.site" target="_blank" rel="noopener noreferrer"
+              className="text-white/50 font-medium hover:text-[#ff385c] transition-colors duration-150">
+              Avulex Technologies
+            </a>
           </p>
+          <a href="/admin"
+            className="text-white/20 text-xs hover:text-white/50 transition-colors duration-150">
+            Admin
+          </a>
         </div>
       </div>
     </footer>
